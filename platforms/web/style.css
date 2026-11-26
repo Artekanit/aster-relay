@@ -1,0 +1,58 @@
+:root {
+  color-scheme: dark;
+  background: #070d18;
+  color: #eef6f5;
+  font: 15px/1.5 system-ui, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 50% 32%, #1a2c41 0%, #0c1525 51%, #060a13 100%);
+}
+
+.stage {
+  position: relative;
+  box-sizing: border-box;
+  width: min(520px, calc(100vw - 20px), calc((100vh - 24px) * .689655));
+  width: min(520px, calc(100vw - 20px), calc((100svh - 24px) * .689655));
+  aspect-ratio: 320 / 464;
+  background: #0a1220;
+  outline: 1px solid #3b5068;
+  box-shadow: 0 16px 70px #03070f, 0 0 1px 5px #0e1929;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  touch-action: none;
+  cursor: pointer;
+}
+
+canvas:focus-visible {
+  outline: 2px solid #6ee8c6;
+  outline-offset: 4px;
+}
+
+#loading {
+  position: absolute;
+  inset: auto 8px 46%;
+  margin: 0;
+  padding: .8em;
+  text-align: center;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
