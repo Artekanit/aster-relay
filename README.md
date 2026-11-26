@@ -90,7 +90,7 @@ ctest --test-dir build/web --output-on-failure
 .\gradlew.bat :app:assembleDebug
 ```
 
-На Linux или macOS используйте `./gradlew :app:assembleDebug`. Путь к результату относительно корня проекта указан в `android/app/build/outputs/apk/debug/app-debug.apk`.
+На Linux или macOS используйте `./gradlew :app:assembleDebug`. Относительно корня проекта APK появится по пути `android/app/build/outputs/apk/debug/app-debug.apk`.
 
 ## Автоматические тесты
 
@@ -113,6 +113,6 @@ cd aster-relay-git
 git log --oneline
 ```
 
-При публикации на GitHub из этой папки войдите в GitHub CLI и отправьте историю командой `gh repo create aster-relay --source=. --public --push`.
+При публикации на GitHub из этой папки войдите в GitHub CLI и отправьте историю командой `gh repo create aster-relay --source=. --remote=github --public --push`.
 
 Файлы Gradle Wrapper взяты из Gradle 8.9 и распространяются по Apache License 2.0. Текст лицензии находится в `android/gradle/wrapper/LICENSE`.
