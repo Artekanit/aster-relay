@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aster Relay</string>
+    <string name="game_controls">Aster Relay. Tap Start, then use the on-screen arrows or tap a neighboring tile.</string>
+</resources>
